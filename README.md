@@ -1,0 +1,4 @@
+## Tecnologias 
+- Nestjs
+- TypeORM
+- React
