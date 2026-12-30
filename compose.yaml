@@ -37,6 +37,8 @@ services:
       PORT: 3000
       DB_HOST: db
       DB_PORT: 3306
+      # Só para a rede local do Docker, que não usa TLS
+      DB_ALLOW_PUBLIC_KEY_RETRIEVAL: "true"
       DB_NAME: ${DB_NAME:?copie .env.example para .env}
       DB_USER: ${DB_USER:?copie .env.example para .env}
       DB_PASSWORD: ${DB_PASSWORD:?copie .env.example para .env}
